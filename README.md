@@ -1,16 +1,23 @@
-## Hi there 👋
+Hola, soy Jade
 
-<!--
-**jadecitarey/jadecitarey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Sistemas Computacionales (6º semestre)  
+Interesado en el desarrollo de software y la creación de sistemas funcionales  
+En constante aprendizaje y crecimiento profesional
 
-Here are some ideas to get you started:
+Tecnologías y herramientas
+- Python
+- Tkinter
+- C#
+- Windows Forms
+- JSON
+- Git & GitHub
+- SQL (básico)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Proyectos destacados
+ICEKINGS POS System — Sistema de punto de venta en Python (Tkinter)
+
+Objetivo profesional
+Desarrollarme como ingeniero en sistemas, adquiriendo experiencia práctica en el desarrollo de aplicaciones y soluciones de software.
+
+Contacto
+- GitHub: @jadecitraey
